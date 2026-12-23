@@ -2,9 +2,6 @@
 
 An end-to-end data analytics project built to analyze order revenue, shipping costs, return rates, and net profit margins across cities and product categories.
 
-## Dashboard Preview
-![Dashboard Preview](dashboard.png)
-
 ## Tech Stack
 - **Python:** Data generation, cleaning, and SQLite database loading (`pandas`, `sqlite3`)
 - **SQL (SQLite):** Data modeling and margin calculation views (`vw_final_margin_data`)
